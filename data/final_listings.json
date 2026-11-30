@@ -11856,10 +11856,8 @@
   "hoa": 737,
   "hoa_src": "Zillow",
   "roof": "replaced/new 2024",
-  "passes_all": false,
-  "fails": [
-   "excluded-community"
-  ],
+  "passes_all": true,
+  "fails": [],
   "verify_detached": true,
   "preferred": "",
   "text_score": -13,

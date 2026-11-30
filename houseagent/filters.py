@@ -157,7 +157,7 @@ def evaluate(rec, cfg):
     if c["exclude_country_clubs"] and club:
         fails.append("country-club?")
 
-    ex_blob = " ".join([f["subdivision"] or "", f["community"] or ""]).upper()
+    ex_blob = (f["subdivision"] or "").upper()   # plat name only: Parkwalk homes list an Aberdeen HOA but include amenities with no membership fee
     if any(t in ex_blob for t in cfg.get("excluded_communities", [])):
         fails.append("excluded-community")
 
