@@ -23,6 +23,8 @@ for letter, sub in zip(LETTERS, subs):
     photos = rec["listingPhotos"][first:first+count]
     urls = [p["mixedSources"]["jpeg"][0]["url"] for p in photos]
     with ThreadPoolExecutor(6) as ex: imgs = list(ex.map(fetch, urls))
+    if not [i for i in imgs if i]:
+        print('SKIP (no photos):', rec['listingAddress']['street']); continue
     rows = (len(imgs)+COLS-1)//COLS
     sheet = Image.new("RGB", (COLS*TW, rows*TH), (0, 0, 0)); d = ImageDraw.Draw(sheet)
     for k, im in enumerate(imgs):
