@@ -5,8 +5,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from houseagent.apify import run_actor, zillow_forsale_url
 from houseagent.filters import load_config, in_geofence
 
-out = sys.argv[1]; cfg = load_config()
-url = zillow_forsale_url(-80.1750, -80.1150, 26.4086, 26.5720)
+out = sys.argv[1]; cfg = load_config(); MAXP = int(sys.argv[2]) if len(sys.argv) > 2 else 400000
+url = zillow_forsale_url(-80.1750, -80.1150, 26.4086, 26.5720, max_price=MAXP)
 items, st = run_actor("maxcopell~zillow-scraper", {"searchUrls": [{"url": url}], "extractionMethod": "PAGINATION_WITH_ZOOM_IN"})
 json.dump(items, open(out + "_search.json", "w"))
 print(f"search: {len(items)} listings, ${st.get('usageTotalUsd')}", flush=True)
