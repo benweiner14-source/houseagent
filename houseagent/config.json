@@ -182,5 +182,13 @@
     "coach home",
     "carriage home",
     "one of two"
+  ],
+  "excluded_communities": [
+    "KINGS POINT",
+    "ABERDEEN",
+    "CASCADES",
+    "JONES PAR",
+    "INDIAN SPRING",
+    "COUNTRY GREENS"
   ]
 }

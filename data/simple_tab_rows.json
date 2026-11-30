@@ -1,0 +1,158 @@
+[
+ {
+  "address": "8521 LEEWAY Lane",
+  "url": "https://www.zillow.com/homedetails/8521-Leeway-Ln-Boynton-Beach-FL-33436/46577263_zpid/",
+  "community": "Windward Palm Beach",
+  "sqft": 1818,
+  "ask": 359000,
+  "discount": 0.12616228015694608,
+  "confidence": "Low",
+  "example": {
+   "address": "8436 Northstar Court",
+   "url": "https://www.zillow.com/homedetails/8436-Northstar-Ct-Boynton-Beach-FL-33436/46577223_zpid/",
+   "sqft": 1818,
+   "buy": null,
+   "sell": 400000,
+   "kind": "Resale only, top sale (no flip found)"
+  }
+ },
+ {
+  "address": "7299 V\u00eda Genova",
+  "url": "https://www.zillow.com/homedetails/7299-Via-Genova-Delray-Beach-FL-33446/50936216_zpid/",
+  "community": "Villa Borghese",
+  "sqft": 1558,
+  "ask": 349900,
+  "discount": 0.13518316517979234,
+  "confidence": "High",
+  "example": {
+   "community": "VILLA BORGHESE",
+   "address": "7188 Via Verona",
+   "url": "https://www.zillow.com/homedetails/7188-Via-Verona-Delray-Beach-FL-33446/50936272_zpid/",
+   "sqft": 1722,
+   "buy": 385000,
+   "sell": 579000,
+   "hold": 124,
+   "kind": "Flip, held 4 months"
+  }
+ },
+ {
+  "address": "7767 CORAL LAKE Drive",
+  "url": "https://www.zillow.com/homedetails/7767-Coral-Lake-Dr-Delray-Beach-FL-33446/46612174_zpid/",
+  "community": "Emerald Pointe",
+  "sqft": 1531,
+  "ask": 299000,
+  "discount": 0.1419657231876752,
+  "confidence": "High",
+  "example": {
+   "community": "EMERALD POINTE",
+   "address": "14298 Ruby Pointe Dr",
+   "url": "https://www.zillow.com/homedetails/14298-Ruby-Pointe-Dr-Delray-Beach-FL-33446/46611554_zpid/",
+   "sqft": 1524,
+   "buy": 320000,
+   "sell": 465000,
+   "hold": 176,
+   "kind": "Flip, held 6 months"
+  }
+ },
+ {
+  "address": "14537 Shadow Wood Lane",
+  "url": "https://www.zillow.com/homedetails/14537-Shadow-Wood-Ln-Delray-Beach-FL-33484/46607708_zpid/",
+  "community": "Coco Wood Lakes",
+  "sqft": 1364,
+  "ask": 349900,
+  "discount": 0.14711734831240364,
+  "confidence": "High",
+  "example": {
+   "community": "COCO WOOD LAKES",
+   "address": "6251 Hitchin Post Way",
+   "url": "https://www.zillow.com/homedetails/6251-Hitchin-Post-Way-Delray-Beach-FL-33484/46607983_zpid/",
+   "sqft": 1315,
+   "buy": 260000,
+   "sell": 565000,
+   "hold": 353,
+   "kind": "Flip, held 12 months"
+  }
+ },
+ {
+  "address": "7123 Via Genova",
+  "url": "https://www.zillow.com/homedetails/7123-Via-Genova-Delray-Beach-FL-33446/50936237_zpid/",
+  "community": "Villa Borghese",
+  "sqft": 1588,
+  "ask": 375000,
+  "discount": 0.1772182094221474,
+  "confidence": "High",
+  "example": {
+   "community": "VILLA BORGHESE",
+   "address": "7188 Via Verona",
+   "url": "https://www.zillow.com/homedetails/7188-Via-Verona-Delray-Beach-FL-33446/50936272_zpid/",
+   "sqft": 1722,
+   "buy": 385000,
+   "sell": 579000,
+   "hold": 124,
+   "kind": "Flip, held 4 months"
+  }
+ },
+ {
+  "address": "5537 Parkwalk Circle E",
+  "url": "https://www.zillow.com/homedetails/5537-Parkwalk-Cir-E-Boynton-Beach-FL-33472/46578161_zpid/",
+  "community": "Parkwalk",
+  "sqft": 1372,
+  "ask": 225000,
+  "discount": 0.18147791753913378,
+  "confidence": "Medium",
+  "example": {
+   "address": "5799 Parkwalk Cir W",
+   "url": "https://www.zillow.com/homedetails/5799-Parkwalk-Cir-W-Boynton-Beach-FL-33472/46578283_zpid/",
+   "sqft": 1371,
+   "buy": null,
+   "sell": 395313,
+   "kind": "Resale only, top sale (no flip found)"
+  }
+ },
+ {
+  "address": "6395 Whispering Wind Way",
+  "url": "https://www.zillow.com/homedetails/6395-Whispering-Wind-Way-Delray-Beach-FL-33484/46607630_zpid/",
+  "community": "Coco Wood Lakes",
+  "sqft": 1709,
+  "ask": 459000,
+  "discount": 0.21560750788507255,
+  "confidence": "High",
+  "example": {
+   "community": "COCO WOOD LAKES",
+   "address": "14734 Wood Lodge Lane",
+   "url": "https://www.zillow.com/homedetails/14734-Woodlodge-Ln-Delray-Beach-FL-33484/46608009_zpid/",
+   "sqft": 1710,
+   "buy": 337500,
+   "sell": 415000,
+   "hold": 207,
+   "kind": "Flip, held 7 months"
+  }
+ },
+ {
+  "address": "6605 JOG PALM Drive",
+  "url": "https://www.zillow.com/homedetails/6605-Jog-Palm-Dr-Boynton-Beach-FL-33437/50935205_zpid/",
+  "community": "Jog Est",
+  "sqft": 1840,
+  "ask": 465000,
+  "discount": 0.2626668391619029,
+  "confidence": "Low",
+  "example": {
+   "address": "6722 Jog Palm Drive",
+   "url": "https://www.zillow.com/homedetails/6722-Jog-Palm-Dr-Boynton-Beach-FL-33437/50935127_zpid/",
+   "sqft": 1793,
+   "buy": null,
+   "sell": 419000,
+   "kind": "Resale only, top sale (no flip found)"
+  }
+ },
+ {
+  "address": "5304 Wycombe Ave",
+  "url": "https://www.zillow.com/homedetails/5304-Wycombe-Ave-Boynton-Beach-FL-33437/54149081_zpid/",
+  "community": "Unknown",
+  "sqft": 1990,
+  "ask": 449900,
+  "discount": 0.28352624892956746,
+  "confidence": "Medium",
+  "example": null
+ }
+]

@@ -157,6 +157,10 @@ def evaluate(rec, cfg):
     if c["exclude_country_clubs"] and club:
         fails.append("country-club?")
 
+    ex_blob = " ".join([f["subdivision"] or "", f["community"] or ""]).upper()
+    if any(t in ex_blob for t in cfg.get("excluded_communities", [])):
+        fails.append("excluded-community")
+
     d_hits = _hits(f["description"], cfg["distress_terms"])
     p_hits = _hits(f["description"], cfg["polish_terms"])
     text_score = sum(cfg["distress_terms"][t] for t in d_hits) + sum(cfg["polish_terms"][t] for t in p_hits)
