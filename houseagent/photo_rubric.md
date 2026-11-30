@@ -50,3 +50,8 @@ Score from: living/dining, kitchen, bathrooms, bedrooms, ceilings, floors.
 | 7032 Cataluna Cir | pretty good, old floors, green walls, old furniture |
 | 7299 Via Genova | pretty decent, ugly furniture, old appliances, scary wallpaper |
 | 6277 Overland Pl | definitely no, floors/counters/backsplash/appliances all updated |
+
+## Verified renovated comps (use these as ARV evidence; see data/verified_renovated_comps.json)
+Owner-confirmed (2026-11): 6847 Viale Elizabeth ($555k, 1,722 sf, $322/sf) and 6615 Via Roma ($510k, 1,606 sf, $318/sf), both Villa Borghese.
+Both are owner-renovated resales, NOT flips. Lesson: a community's price ceiling must include renovated sales with long ownership,
+not only buy-and-resell-within-12-months flips.
