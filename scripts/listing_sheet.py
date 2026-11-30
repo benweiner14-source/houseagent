@@ -17,8 +17,9 @@ def fetch(url):
         return Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read())).convert("RGB")
     except Exception: return None
 
-for letter, sub in zip("ABCDEFGHIJ", subs):
-    rec = next(r for r in raw if sub.lower() in (r["listingAddress"]["street"] or "").lower())
+LETTERS = os.environ.get("LETTERS", "ABCDEFGHIJ")
+for letter, sub in zip(LETTERS, subs):
+    rec = next(r for r in raw if (str(r["zpid"]) == sub if sub.isdigit() else sub.lower() in (r["listingAddress"]["street"] or "").lower()))
     photos = rec["listingPhotos"][first:first+count]
     urls = [p["mixedSources"]["jpeg"][0]["url"] for p in photos]
     with ThreadPoolExecutor(6) as ex: imgs = list(ex.map(fetch, urls))

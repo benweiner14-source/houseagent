@@ -5,13 +5,13 @@
     "min_days_on_market": 30,
     "single_family_only": true,
     "allow_55_plus": true,
-    "exclude_country_clubs": true
+    "exclude_country_clubs": true,
+    "villa_min_lot_sqft_detached": 4000
   },
   "geofence": {
-    "_comment": "West of Military Trail, north of Clint Moore Rd. North/west edges are my defaults - confirm with owner.",
+    "_comment": "West of Military Trail, west edge = Florida's Turnpike, north of Clint Moore Rd, south of Hypoluxo Rd (owner-confirmed).",
     "south_lat": 26.409,
-    "north_lat": 26.56,
-    "west_lon": -80.225,
+    "north_lat": 26.572,
     "military_trail": [
       [
         26.4334,
@@ -26,7 +26,29 @@
         -80.1151
       ]
     ],
-    "military_buffer_deg": 0.0
+    "military_buffer_deg": 0.0,
+    "turnpike": [
+      [
+        26.4086,
+        -80.1715
+      ],
+      [
+        26.4665,
+        -80.1747
+      ],
+      [
+        26.4849,
+        -80.1725
+      ],
+      [
+        26.5221,
+        -80.1725
+      ],
+      [
+        26.6022,
+        -80.1738
+      ]
+    ]
   },
   "country_club_terms": [
     "country club",
@@ -110,7 +132,6 @@
     "move in ready": -5,
     "turnkey": -5,
     "turn-key": -5,
-    "new roof": -2,
     "new kitchen": -4,
     "brand new": -3,
     "brand-new": -3,
@@ -144,5 +165,22 @@
     "rainberry bay",
     "palm isles",
     "pheasant walk"
+  ],
+  "attached_terms": [
+    "duplex",
+    "attached",
+    "common wall",
+    "shared wall",
+    "party wall",
+    "zero lot",
+    "zero-lot",
+    "paired villa",
+    "half of a",
+    "townhome",
+    "townhouse",
+    "patio home",
+    "coach home",
+    "carriage home",
+    "one of two"
   ]
 }

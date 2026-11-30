@@ -11,8 +11,12 @@ def load_config(path=None):
         return json.load(f)
 
 
+def interp_lon(lat, pts):
+    return military_lon_at(lat, pts)
+
+
 def military_lon_at(lat, pts):
-    """Linear interpolation of Military Trail's longitude at a given latitude."""
+    """Linear interpolation of a north-south road's longitude at a given latitude."""
     pts = sorted(pts)
     if lat <= pts[0][0]:
         return pts[0][1]
@@ -27,7 +31,7 @@ def in_geofence(lat, lon, cfg):
     g = cfg["geofence"]
     if lat is None or lon is None:
         return False
-    if not (g["south_lat"] <= lat <= g["north_lat"]) or lon < g["west_lon"]:
+    if not (g["south_lat"] <= lat <= g["north_lat"]) or lon < interp_lon(lat, g["turnpike"]):
         return False
     return lon < military_lon_at(lat, g["military_trail"]) - g["military_buffer_deg"]
 
@@ -74,6 +78,60 @@ def facts(rec):
     }
 
 
+def lot_sqft(rec):
+    la = rec.get("lotArea") or {}
+    v, u = la.get("value"), (la.get("unit") or "").lower()
+    if v is None:
+        return None
+    return v * 43560 if u.startswith("acre") else v
+
+
+def attached_check(rec, f, cfg):
+    """Returns (is_attached, reason, verify). verify=True means 'Villa' with a big lot - could be detached."""
+    r = rec.get("resoFacts") or {}
+    struct = (r.get("structureType") or "").lower()
+    subtype = str(r.get("propertySubType") or "").lower()
+    desc = (f["description"] or "").lower()
+    if r.get("hasAttachedProperty"):
+        return True, "zillow-attached-flag", False
+    if "attached" in struct.replace("detached", ""):
+        return True, "structureType=" + struct, False
+    if "villa" in struct:
+        return True, "structureType=" + struct, False
+    hits = _hits(desc, cfg["attached_terms"])
+    if hits:
+        return True, "description:" + ",".join(hits), False
+    if "villa" in subtype:
+        lot = lot_sqft(rec)
+        if lot is None or lot < cfg["criteria"]["villa_min_lot_sqft_detached"]:
+            return True, f"villa-small-lot({lot})", False
+        return False, "villa-large-lot", True
+    return False, "", False
+
+
+NEW_ROOF = re.compile(r"(new|newer|replaced|brand[- ]new|recent(?:ly)?|re-?roof(?:ed)?|updated|installed|\bin 20\d\d)", re.I)
+OLD_ROOF = re.compile(r"(original|older|old roof|needs? (?:a )?(?:new )?roof|roof needs?|aging|aged|end of (?:its )?life|worn|leak|as[- ]is roof|roof (?:is )?(?:\d{2}|thirty|twenty) years)", re.I)
+YEAR = re.compile(r"\b(19[89]\d|20[0-2]\d)\b")
+
+
+def roof_info(desc, reso):
+    """Scan description sentences that mention a roof. Returns (status, year, snippets)."""
+    sents = [x.strip() for x in re.split(r"(?<=[.!?])\s+|\n", desc or "") if re.search(r"\broof", x, re.I)]
+    status, year = "not mentioned", None
+    for sn in sents:
+        yrs = YEAR.findall(sn)
+        if OLD_ROOF.search(sn) and not re.search(r"(new|replaced) roof", sn, re.I):
+            status = "ORIGINAL/OLD"
+        elif NEW_ROOF.search(sn) or yrs:
+            if status != "ORIGINAL/OLD":
+                status = "replaced/new"
+            if yrs:
+                year = max(int(y) for y in yrs)
+        elif status == "not mentioned":
+            status = "mentioned (unclear)"
+    return status, year, [x[:160] for x in sents[:3]]
+
+
 def evaluate(rec, cfg):
     f = facts(rec)
     c = cfg["criteria"]
@@ -81,7 +139,9 @@ def evaluate(rec, cfg):
     if f["home_type"] != "SINGLE_FAMILY":
         fails.append(f"type={f['home_type']}")
     addr = (f["address"] or "")
-    if f["attached"] or re.search(r"(#|\bapt\b|\bunit\b)", addr, re.I):
+    is_att, att_reason, verify = attached_check(rec, f, cfg)
+    f["attached_reason"], f["verify_detached"] = att_reason, verify
+    if is_att or re.search(r"(#|\bapt\b|\bunit\b)", addr, re.I):
         fails.append("attached/unit")
     if f["price"] is None or f["price"] > c["max_price"]:
         fails.append("price")
@@ -105,6 +165,8 @@ def evaluate(rec, cfg):
     preferred = [n for n in cfg.get("preferred_communities", [])
                  if re.search(r"(?<![a-z])" + re.escape(n.replace("the ", "", 1) if n.startswith("the ") else n) + r"(?![a-z])", pref_blob)]
 
-    f.update(preferred=preferred, fails=fails, passes=not fails, club_hits=club, distress_hits=d_hits,
+    roof_status, roof_year, roof_snips = roof_info(f["description"], rec.get("resoFacts") or {})
+    f.update(roof_status=roof_status, roof_year=roof_year, roof_snippets=roof_snips,
+             roof_type=(rec.get("resoFacts") or {}).get("roofType"), preferred=preferred, fails=fails, passes=not fails, club_hits=club, distress_hits=d_hits,
              polish_hits=p_hits, text_score=text_score)
     return f
