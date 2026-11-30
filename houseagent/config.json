@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "max_price": 400000,
+    "max_sqft": 1750,
+    "min_days_on_market": 30,
+    "single_family_only": true,
+    "allow_55_plus": true,
+    "exclude_country_clubs": true
+  },
+  "geofence": {
+    "_comment": "West of Military Trail, north of Clint Moore Rd. North/west edges are my defaults - confirm with owner.",
+    "south_lat": 26.4090,
+    "north_lat": 26.5600,
+    "west_lon": -80.2250,
+    "military_trail": [
+      [26.4334, -80.1220],
+      [26.4878, -80.1226],
+      [26.5581, -80.1151]
+    ],
+    "military_buffer_deg": 0.0
+  },
+  "country_club_terms": [
+    "country club", "golf club", "golf course", "golf membership", "equity membership",
+    "social membership", "club membership", "mandatory membership", "mandatory club",
+    "bundled golf", "golf community", "golf-course", "fairway"
+  ],
+  "distress_terms": {
+    "tlc": 4, "t.l.c": 4, "mold": 6, "mildew": 3, "remediation": 6, "water damage": 6,
+    "water intrusion": 5, "leak": 3, "fire damage": 6, "hurricane damage": 5, "storm damage": 5,
+    "as-is": 4, "as is": 4, "sold as is": 5, "fixer": 6, "handyman": 6, "contractor special": 6,
+    "investor": 3, "cash only": 4, "cash buyers": 4, "cash offers": 3, "needs work": 6,
+    "needs updating": 5, "needs renovation": 6, "needs rehab": 6, "needs repairs": 5,
+    "rehab": 4, "gut": 4, "original condition": 5, "original owner": 3, "dated": 3,
+    "estate sale": 4, "estate": 2, "probate": 3, "bring your vision": 4, "bring your imagination": 4,
+    "diamond in the rough": 5, "opportunity": 1, "potential": 2, "motivated": 2, "unpermitted": 3,
+    "no permits": 3, "roof needs": 5, "needs a new roof": 5, "ac needs": 4, "needs new": 4,
+    "deferred maintenance": 6, "sweat equity": 5, "priced to sell": 2, "bank owned": 3,
+    "reo": 3, "foreclosure": 3, "condemned": 8, "uninhabitable": 8, "tenant occupied": 1
+  },
+  "polish_terms": {
+    "renovated": -5, "remodeled": -5, "updated": -3, "newly updated": -5, "fully updated": -6,
+    "move-in ready": -5, "move in ready": -5, "turnkey": -5, "turn-key": -5, "new roof": -2,
+    "new kitchen": -4, "brand new": -3, "brand-new": -3, "impact windows": -1, "impact glass": -1,
+    "stunning": -3, "showcase": -4, "pristine": -4, "meticulous": -4, "like new": -4,
+    "granite": -2, "quartz": -3, "stainless": -2, "freshly painted": -3, "upgraded": -3
+  }
+}
