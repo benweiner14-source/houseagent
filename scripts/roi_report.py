@@ -4,7 +4,7 @@ import json, os, re, statistics as st, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from houseagent.flipcalc import flip, max_purchase, Assumptions
 
-HURDLE = 0.10
+HURDLE = float(sys.argv[1]) if len(sys.argv) > 1 else 0.10
 HOA = json.load(open("data/flipstudy/hoa_by_zpid.json"))
 RATES = (40, 70, 100)
 homes = [h for h in json.load(open("data/flipstudy/homes_sold_24m.json")) if 900 <= h["sqft"] <= 1750]
@@ -92,7 +92,7 @@ for l in leads:
         d[f"max{rr}"] = max_price_for_roi(arv, sq, rr, a)
     res.append(d)
 json.dump(res, open("data/flipstudy/leads_roi.json", "w"), indent=1, default=str)
-print(f"{'score':>5} {'address':26}{'subdivision':20}{'sf':>5} {'ask':>8} {'ARV':>8} {'HOA':>5} | ROI@ask  $40   $70  $100 | max buy for 10%: $40   $70   $100")
+print(f"{'score':>5} {'address':26}{'subdivision':20}{'sf':>5} {'ask':>8} {'ARV':>8} {'HOA':>5} | ROI@ask  $40   $70  $100 | max buy for hurdle: $40   $70   $100")
 for d in sorted([x for x in res if x["arv"]], key=lambda x: -x["roi70"]):
     print(f"{str(d['score']):>5} {d['address'][:25]:26}{d['sub'][:19]:20}{d['sqft']:>5} {d['ask']:>8,} {d['arv']:>8,.0f} {d['hoa']:>5.0f} | {d['roi40']:>12.0%} {d['roi70']:>5.0%} {d['roi100']:>5.0%} | {d['max40']:>14,.0f} {d['max70']:>6,.0f} {d['max100']:>6,.0f}")
 for d in res:
