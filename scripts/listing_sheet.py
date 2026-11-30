@@ -31,4 +31,4 @@ for letter, sub in zip(LETTERS, subs):
             im.thumbnail((TW-4, TH-4)); sheet.paste(im, (x+2+(TW-4-im.width)//2, y+2+(TH-4-im.height)//2))
         lab = f"{letter}{k+1}"; d.rectangle([x+6, y+6, x+16+20*len(lab), y+46], fill=(0, 0, 0)); d.text((x+10, y+8), lab, fill=(255, 220, 0), font=font)
     p = os.path.join(outdir, f"{name}_{letter}.jpg"); sheet.save(p, quality=82)
-    print(p, "|", rec["listingAddress"]["street"], rec["listingAddress"].get("subdivision"), rec["yearBuilt"], f"{rec['daysOnZillow']}d", rec["listingPrice"]["formatted"], f"{rec['livingArea']}sf")
+    print(p, "|", rec["listingAddress"]["street"], rec["listingAddress"].get("subdivision"), rec.get("yearBuilt"), f"{rec.get('daysOnZillow')}d", (rec.get("listingPrice") or {}).get("formatted"), f"{rec.get('livingArea')}sf")

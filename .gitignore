@@ -1,0 +1,6 @@
+# Large raw Apify dumps (regenerate with scripts/fetch_sold*.py)
+data/sold_search.json
+data/sold_history.json
+data/sold_geofence_le2000.json
+data/sold_test.json
+data/raw_details.json
