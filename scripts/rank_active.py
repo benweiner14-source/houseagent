@@ -4,6 +4,7 @@ import json, os, re, statistics as st, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from houseagent.filters import load_config, evaluate
 from houseagent.flipcalc import flip, Assumptions
+from houseagent.community import community
 
 det = json.load(open(sys.argv[1])); H = float(sys.argv[2]) if len(sys.argv) > 2 else 0.15
 PSF = float(sys.argv[3]) if len(sys.argv) > 3 else 67; MAXSF = int(sys.argv[4]) if len(sys.argv) > 4 else 2000
@@ -20,7 +21,8 @@ def norm_sub(s):
 
 homes = [h for h in json.load(open("data/flipstudy/homes_sold_24m.json")) if 900 <= h["sqft"] <= 2000]
 by = {}
-for h in homes: by.setdefault(norm_sub(h["raw_subdivision"]), []).append(h)
+SMAP = json.load(open("data/flipstudy/street_map.json")); PREF = cfg.get("preferred_communities", [])
+for h in homes: by.setdefault(h["subdivision"], []).append(h)
 q = lambda v, p: sorted(v)[min(len(v) - 1, int(p * len(v)))]
 psf = {s: (q([h["ppsf"] for h in v], .75), q([h["ppsf"] for h in v], .90), len(v)) for s, v in by.items() if len(v) >= 8 and s != "UNKNOWN"}
 
@@ -34,7 +36,7 @@ def maxbuy(arv, sq, a, h):
 rows = []
 for rec in det:
     e = evaluate(rec, cfg)
-    sub = norm_sub(e["subdivision"]); sq = e["sqft"]; ask = e["price"]
+    sub = community(rec, SMAP, PREF); sq = e["sqft"]; ask = e["price"]
     hoa = e["hoa_monthly"] if e["hoa_monthly"] is not None else 0
     d = dict(address=e["address"], city=e["city"], sub=sub, sqft=sq, ask=ask, dom=e["dom"], year=e["year_built"], hoa=hoa, passes=e["passes"],
              fails=e["fails"], verify=e["verify_detached"], roof=e["roof_status"] + (f" {e['roof_year']}" if e["roof_year"] else ""),

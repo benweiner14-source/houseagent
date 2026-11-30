@@ -108,7 +108,7 @@
   "roi_p90": 0.04424338266539658,
   "profit_p90": 8697.237333333353,
   "max_p90": 196299.2314957797,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "5815 Island Reach Lane",
@@ -162,7 +162,7 @@
   "roi_p90": -0.34107607091767217,
   "profit_p90": -88822.48466666671,
   "max_p90": 229962.52410008849,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "10773 Royal Caribbean Circle",
@@ -193,7 +193,7 @@
  {
   "address": "5665 LAKEVIEW MEWS Drive",
   "city": "Boynton Beach",
-  "sub": "VILLAS OF GREEN GLEN II-B",
+  "sub": "VILLAS OF GREEN GLEN II",
   "sqft": 1649,
   "ask": 330000,
   "dom": 31,
@@ -207,7 +207,16 @@
   "roof": "not mentioned",
   "text": 0,
   "preferred": "",
-  "url": "https://www.zillow.com/homedetails/5665-Lakeview-Mews-Dr-Boynton-Beach-FL-33437/46596625_zpid/"
+  "url": "https://www.zillow.com/homedetails/5665-Lakeview-Mews-Dr-Boynton-Beach-FL-33437/46596625_zpid/",
+  "arv_p75": 404005,
+  "roi_p75": -0.36737272819614253,
+  "profit_p75": -86862.03033333336,
+  "max_p75": 219961.28738699574,
+  "arv_p90": 448528,
+  "roi_p90": -0.1892968647969809,
+  "profit_p90": -45010.41033333336,
+  "max_p90": 257428.13181211677,
+  "comps": 8
  },
  {
   "address": "6194 Lasalle Road",
@@ -318,7 +327,7 @@
   "roi_p90": -0.22047851336537333,
   "profit_p90": -48437.10833333334,
   "max_p90": 201786.04518672885,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "7573 Lexington Club Boulevard #A",
@@ -436,7 +445,16 @@
   "roof": "replaced/new",
   "text": -14,
   "preferred": "",
-  "url": "https://www.zillow.com/homedetails/6128-Kings-Gate-Cir-Delray-Beach-FL-33484/46609429_zpid/"
+  "url": "https://www.zillow.com/homedetails/6128-Kings-Gate-Cir-Delray-Beach-FL-33484/46609429_zpid/",
+  "arv_p75": 323817,
+  "roi_p75": -0.699865941036025,
+  "profit_p75": -151852.8363333334,
+  "max_p75": 174126.35837543663,
+  "arv_p90": 360525,
+  "roi_p90": -0.5381042857879826,
+  "profit_p90": -117347.31633333338,
+  "max_p90": 205016.75042353192,
+  "comps": 8
  },
  {
   "address": "6162 BAY ISLES Drive",
@@ -454,15 +472,15 @@
   "text": -2,
   "preferred": "",
   "url": "https://www.zillow.com/homedetails/6162-Bay-Isles-Dr-Boynton-Beach-FL-33437/46599075_zpid/",
-  "arv_p75": 461472,
-  "roi_p75": -0.4341154131626451,
-  "profit_p75": -118368.19200000004,
-  "max_p75": 256632.59981109723,
+  "arv_p75": 445056,
+  "roi_p75": -0.4915966688513087,
+  "profit_p75": -133799.23200000008,
+  "max_p75": 242818.26299455785,
   "arv_p90": 470592,
   "roi_p90": -0.4022710141018395,
   "profit_p90": -109795.39199999999,
   "max_p90": 264307.2313758414,
-  "comps": 12
+  "comps": 13
  },
  {
   "address": "7700 CORAL LAKE Drive",
@@ -495,7 +513,7 @@
  {
   "address": "6193 Heliconia Road",
   "city": "Delray Beach",
-  "sub": "FLORAL LAKES PH 3 AND",
+  "sub": "FLORAL LAKES",
   "sqft": 1378,
   "ask": 369000,
   "dom": 38,
@@ -510,15 +528,15 @@
   "text": -18,
   "preferred": "floral lakes",
   "url": "https://www.zillow.com/homedetails/6193-Heliconia-Rd-Delray-Beach-FL-33484/50937078_zpid/",
-  "arv_p75": 355524,
-  "roi_p75": -0.6748366064839588,
-  "profit_p75": -155067.14066666667,
-  "max_p75": 198506.4403832027,
-  "arv_p90": 381706,
-  "roi_p90": -0.5657976268512548,
-  "profit_p90": -130456.06066666666,
-  "max_p90": 220539.02850032237,
-  "comps": 20
+  "arv_p75": 363792,
+  "roi_p75": -0.6403227986599243,
+  "profit_p75": -147295.2206666667,
+  "max_p75": 205464.09978860884,
+  "arv_p90": 409266,
+  "roi_p90": -0.4518194691506632,
+  "profit_p90": -104549.66066666663,
+  "max_p90": 243731.2265183431,
+  "comps": 77
  },
  {
   "address": "13030 Hampton Lakes Circle",
@@ -638,7 +656,7 @@
   "roi_p90": -0.02397464503361787,
   "profit_p90": -5586.621333333373,
   "max_p90": 228532.84238617116,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "5034 Minto Road",
@@ -692,7 +710,7 @@
   "roi_p90": -0.18385448465626286,
   "profit_p90": -39565.0193333333,
   "max_p90": 200373.10744966348,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "5305 Cleveland Rd",
@@ -748,12 +766,12 @@
   "roi_p90": 0.2348186482640697,
   "profit_p90": 52070.22066666663,
   "max_p90": 236917.70378255198,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "7299 V\u00eda Genova",
   "city": "Delray Beach",
-  "sub": "HUNTINGTON WALK",
+  "sub": "VILLA BORGHESE",
   "sqft": 1558,
   "ask": 349900,
   "dom": 48,
@@ -770,11 +788,11 @@
   "roi_p75": -0.22195831606758268,
   "profit_p75": -53121.41399999999,
   "max_p75": 269822.3381958291,
-  "arv_p90": 470516,
-  "roi_p90": -0.1665923933881801,
-  "profit_p90": -39940.73399999994,
-  "max_p90": 281622.08422662324,
-  "comps": 11
+  "arv_p90": 495444,
+  "roi_p90": -0.06864231473311481,
+  "profit_p90": -16508.41399999999,
+  "max_p90": 302599.41050359065,
+  "comps": 30
  },
  {
   "address": "7400 Hearth Stone Avenue",
@@ -802,7 +820,7 @@
   "roi_p90": 0.08578883373051212,
   "profit_p90": 16064.439333333343,
   "max_p90": 189183.0599241391,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "6722 Moonlit Drive",
@@ -918,7 +936,7 @@
   "roi_p90": -0.2713708876145849,
   "profit_p90": -54938.554333333275,
   "max_p90": 208263.30969550685,
-  "comps": 11
+  "comps": 12
  },
  {
   "address": "7147 Le Chalet Boulevard",
@@ -965,7 +983,7 @@
   "roi_p90": -0.253045661112812,
   "profit_p90": -58573.71066666668,
   "max_p90": 211077.77334672643,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "6171 Bay Isles Drive",
@@ -985,15 +1003,15 @@
   "text": 5,
   "preferred": "",
   "url": "https://www.zillow.com/homedetails/6171-Bay-Isles-Dr-Boynton-Beach-FL-33437/46599068_zpid/",
-  "arv_p75": 481965,
-  "roi_p75": -0.3758916243612454,
-  "profit_p75": -104776.13699999999,
-  "max_p75": 268138.44694982085,
+  "arv_p75": 464820,
+  "roi_p75": -0.4345117529681297,
+  "profit_p75": -120892.43699999992,
+  "max_p75": 253710.64451807336,
   "arv_p90": 491490,
   "roi_p90": -0.34341827053404916,
   "profit_p90": -95822.63699999999,
   "max_p90": 276153.8927452362,
-  "comps": 12
+  "comps": 13
  },
  {
   "address": "7032 Cataluna Circle",
@@ -1019,7 +1037,7 @@
   "roi_p90": -0.4519001735176566,
   "profit_p90": -114256.17133333324,
   "max_p90": 262107.2232800108,
-  "comps": 33
+  "comps": 34
  },
  {
   "address": "5263 Copperleaf Circle",
@@ -1266,7 +1284,7 @@
   "roi_p90": -0.13694355751373366,
   "profit_p90": -28541.429333333333,
   "max_p90": 196204.060508838,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "14537 Shadow Wood Lane",
@@ -1531,7 +1549,16 @@
   "roof": "not mentioned",
   "text": -5,
   "preferred": "",
-  "url": "https://www.zillow.com/homedetails/6353-Royal-Manor-Cir-Delray-Beach-FL-33484/46609277_zpid/"
+  "url": "https://www.zillow.com/homedetails/6353-Royal-Manor-Cir-Delray-Beach-FL-33484/46609277_zpid/",
+  "arv_p75": 403104,
+  "roi_p75": -0.6216025980198215,
+  "profit_p75": -162076.73600000003,
+  "max_p75": 218024.22392467884,
+  "arv_p90": 448800,
+  "roi_p90": -0.45447347116298076,
+  "profit_p90": -119122.49600000004,
+  "max_p90": 256478.16734381794,
+  "comps": 8
  },
  {
   "address": "6699 Moonlit Drive",
@@ -1590,7 +1617,7 @@
  {
   "address": "9628 Crescent View Drive N",
   "city": "Boynton Beach",
-  "sub": "PALM ISLES WEST",
+  "sub": "PALM ISLES",
   "sqft": 1788,
   "ask": 345000,
   "dom": 258,
@@ -1603,15 +1630,15 @@
   "text": 1,
   "preferred": "palm isles",
   "url": "https://www.zillow.com/homedetails/9628-Crescent-View-Dr-N-Boynton-Beach-FL-33437/46582945_zpid/",
-  "arv_p75": 404088,
-  "roi_p75": -0.4487848769836857,
-  "profit_p75": -112792.04400000005,
-  "max_p75": 209627.6457624324,
-  "arv_p90": 497064,
-  "roi_p90": -0.09993275536316114,
-  "profit_p90": -25394.603999999992,
-  "max_p90": 287868.49492511374,
-  "comps": 20
+  "arv_p75": 409452,
+  "roi_p75": -0.4284484510945548,
+  "profit_p75": -107749.88400000002,
+  "max_p75": 214141.54090643322,
+  "arv_p90": 480972,
+  "roi_p90": -0.15976193427572993,
+  "profit_p90": -40521.08399999997,
+  "max_p90": 274326.80949311116,
+  "comps": 45
  },
  {
   "address": "14195 Campanelli Drive",
@@ -1899,7 +1926,7 @@
   "roi_p90": -0.6812981973048747,
   "profit_p90": -159172.83333333337,
   "max_p90": 180294.14851351557,
-  "comps": 38
+  "comps": 40
  },
  {
   "address": "6277 Overland Place",

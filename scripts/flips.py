@@ -10,6 +10,8 @@ hist_path, search_path, outdir = sys.argv[1:4]
 MAX_HOLD = int(sys.argv[4]) if len(sys.argv) > 4 else 365
 os.makedirs(outdir, exist_ok=True)
 search = {str(r["zpid"]): r for r in json.load(open(search_path))}
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from houseagent.community import build_street_map, community
 cfg = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "houseagent", "config.json")))
 PREFERRED = set(cfg.get("preferred_communities", []))
 CUTOFF = datetime(2026, 11, 30) - timedelta(days=730)
@@ -38,7 +40,10 @@ def sales_of(rec):
 
 
 homes, flips = [], []
-for rec in json.load(open(hist_path)):
+_hist = json.load(open(hist_path))
+SMAP = build_street_map(_hist, cfg.get("preferred_communities", []))
+json.dump(SMAP, open(os.path.join(outdir, "street_map.json"), "w"), indent=1)
+for rec in _hist:
     zpid = str(rec.get("zpid"))
     s = search.get(zpid, {})
     addr = rec.get("listingAddress") or {}
@@ -49,7 +54,7 @@ for rec in json.load(open(hist_path)):
     last = sales[-1]
     if d(last["date"]) < CUTOFF:
         continue
-    sub = norm_sub(addr.get("subdivision"))
+    sub = community(rec, SMAP, cfg.get("preferred_communities", []))
     home = dict(zpid=zpid, address=addr.get("street"), city=addr.get("city"), zip=addr.get("zipCode"), subdivision=sub,
                 raw_subdivision=addr.get("subdivision"), sqft=sqft, year_built=rec.get("yearBuilt"),
                 sold_date=last["date"][:10], sold_price=last["price"], ppsf=round(last["price"] / sqft),

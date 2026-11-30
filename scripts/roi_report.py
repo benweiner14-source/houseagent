@@ -7,8 +7,8 @@ from houseagent.flipcalc import flip, max_purchase, Assumptions
 HURDLE = float(sys.argv[1]) if len(sys.argv) > 1 else 0.10
 HOA = json.load(open("data/flipstudy/hoa_by_zpid.json"))
 RATES = (40, 70, 100)
-homes = [h for h in json.load(open("data/flipstudy/homes_sold_24m.json")) if 900 <= h["sqft"] <= 1750]
-flips = [f for f in json.load(open("data/flipstudy/flips.json")) if f["spread"] > 0 and 900 <= f["sqft"] <= 1750]
+homes = [h for h in json.load(open("data/flipstudy/homes_sold_24m.json")) if 900 <= h["sqft"] <= 2000]
+flips = [f for f in json.load(open("data/flipstudy/flips.json")) if f["spread"] > 0 and 900 <= f["sqft"] <= 2000]
 
 
 def norm_sub(s):
@@ -42,7 +42,7 @@ for s, fs in by.items():
             x = flip(f["buy_price"], f["sell_price"], f["sqft"], r, a)["roi"]
             res[r].append(x); allres[r].append(x)
     rows.append((s, len(fs), {r: (st.median(v), sum(x >= HURDLE for x in v)) for r, v in res.items()}))
-print(f"All {len(flips)} profitable flips (900-1750 sf): share clearing {HURDLE:.0%} ROI -> " +
+print(f"All {len(flips)} profitable flips (900-2000 sf): share clearing {HURDLE:.0%} ROI -> " +
       ", ".join(f"${r}/sf: {sum(x >= HURDLE for x in v)}/{len(v)} ({sum(x >= HURDLE for x in v) / len(v):.0%}), median ROI {st.median(v):.0%}" for r, v in allres.items()))
 print(f"\n{'neighborhood':30}{'flips':>5} | " + " | ".join(f"${r}/sf: med ROI  clear" for r in RATES))
 for s, n, m in sorted(rows, key=lambda x: -x[2][70][0]):
