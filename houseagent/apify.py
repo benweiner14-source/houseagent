@@ -48,3 +48,14 @@ def zillow_search_url(west, east, south, north, sold_months="24m", extra_filters
              "mapBounds": {"west": west, "east": east, "south": south, "north": north},
              "filterState": fs, "isListVisible": True}
     return "https://www.zillow.com/homes/recently_sold/?searchQueryState=" + urllib.parse.quote(json.dumps(state, separators=(",", ":")))
+
+
+def zillow_forsale_url(west, east, south, north, max_price=400000, max_sqft=2000):
+    """Active single-family listings (agent, FSBO, bank-owned) in a bounding box."""
+    fs = {k: {"value": False} for k in ["nc", "cmsn", "auc", "pmf", "pf", "tow", "mf", "con", "apa", "manu", "apco", "lot", "rs", "pnd"]}
+    fs.update({"fsba": {"value": True}, "fsbo": {"value": True}, "fore": {"value": True},
+               "price": {"max": max_price}, "sqft": {"max": max_sqft}, "sort": {"value": "globalrelevanceex"}})
+    state = {"pagination": {}, "isMapVisible": True,
+             "mapBounds": {"west": west, "east": east, "south": south, "north": north},
+             "filterState": fs, "isListVisible": True}
+    return "https://www.zillow.com/homes/for_sale/?searchQueryState=" + urllib.parse.quote(json.dumps(state, separators=(",", ":")))
