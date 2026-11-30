@@ -208,38 +208,6 @@
   "note": "Old furniture, green walls, white tile, new range. House is 2000-built and in decent shape"
  },
  {
-  "score": "",
-  "photo_set": "M",
-  "address": "14759 Hideaway Lane",
-  "city": "Delray Beach",
-  "subdivision": "COCO WOOD LAKES SEC 3",
-  "price": 350000,
-  "sqft": 1110,
-  "year_built": 1983,
-  "days_on_zillow": 201,
-  "roof": "not mentioned",
-  "verify_detached": "",
-  "preferred_community": "",
-  "zillow_url": "https://www.zillow.com/homedetails/14759-Hideaway-Lake-Ln-Delray-Beach-FL-33484/46608127_zpid/",
-  "note": "First 12 photos are exterior/aerial; only one interior (oak hutch, slate entry, oak kitchen). Need photos 13+ to score. 201 days"
- },
- {
-  "score": "",
-  "photo_set": "H",
-  "address": "5034 Minto Road",
-  "city": "Boynton Beach",
-  "subdivision": "MIRROR LAKES 1",
-  "price": 323000,
-  "sqft": 1442,
-  "year_built": 1979,
-  "days_on_zillow": 137,
-  "roof": "not mentioned",
-  "verify_detached": "YES",
-  "preferred_community": "",
-  "zillow_url": "https://www.zillow.com/homedetails/5034-Minto-Rd-Boynton-Beach-FL-33472/46585063_zpid/",
-  "note": "First 12 photos are exterior/patio, no interiors. Description reads updated/move-in ready. Verify detached"
- },
- {
   "score": 4,
   "photo_set": "L",
   "address": "9099 Carma Drive",
@@ -270,6 +238,22 @@
   "preferred_community": "",
   "zillow_url": "https://www.zillow.com/homedetails/8240-Waterline-Dr-Boynton-Beach-FL-33472/46578805_zpid/",
   "note": "Wood-look floors, orange accent wall, granite kitchen. Verify detached"
+ },
+ {
+  "score": 3,
+  "photo_set": "W",
+  "address": "5537 Mirror Lakes Boulevard",
+  "city": "Boynton Beach",
+  "subdivision": "Mirror Lakes",
+  "price": 374995,
+  "sqft": 1310,
+  "year_built": 1980,
+  "days_on_zillow": 38,
+  "roof": "not mentioned",
+  "verify_detached": "",
+  "preferred_community": "",
+  "zillow_url": "https://www.zillow.com/homedetails/5537-Mirror-Lakes-Blvd-Boynton-Beach-FL-33472/46585196_zpid/",
+  "note": "Kitchen redone (new cabinets, metal backsplash, newer appliances); older white tile floors. Lakefront"
  },
  {
   "score": 2.5,
@@ -350,5 +334,37 @@
   "preferred_community": "",
   "zillow_url": "https://www.zillow.com/homedetails/6277-Overland-Pl-Delray-Beach-FL-33484/46601521_zpid/",
   "note": "Fully renovated (floors, counters, backsplash, appliances). Verify detached"
+ },
+ {
+  "score": "",
+  "photo_set": "M",
+  "address": "14759 Hideaway Lane",
+  "city": "Delray Beach",
+  "subdivision": "COCO WOOD LAKES SEC 3",
+  "price": 350000,
+  "sqft": 1110,
+  "year_built": 1983,
+  "days_on_zillow": 201,
+  "roof": "not mentioned",
+  "verify_detached": "",
+  "preferred_community": "",
+  "zillow_url": "https://www.zillow.com/homedetails/14759-Hideaway-Lake-Ln-Delray-Beach-FL-33484/46608127_zpid/",
+  "note": "First 12 photos are exterior/aerial; only one interior (oak hutch, slate entry, oak kitchen). Need photos 13+ to score. 201 days"
+ },
+ {
+  "score": "",
+  "photo_set": "H",
+  "address": "5034 Minto Road",
+  "city": "Boynton Beach",
+  "subdivision": "MIRROR LAKES 1",
+  "price": 323000,
+  "sqft": 1442,
+  "year_built": 1979,
+  "days_on_zillow": 137,
+  "roof": "not mentioned",
+  "verify_detached": "YES",
+  "preferred_community": "",
+  "zillow_url": "https://www.zillow.com/homedetails/5034-Minto-Rd-Boynton-Beach-FL-33472/46585063_zpid/",
+  "note": "First 12 photos are exterior/patio, no interiors. Description reads updated/move-in ready. Verify detached"
  }
 ]
