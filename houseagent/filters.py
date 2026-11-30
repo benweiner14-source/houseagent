@@ -101,6 +101,10 @@ def evaluate(rec, cfg):
     p_hits = _hits(f["description"], cfg["polish_terms"])
     text_score = sum(cfg["distress_terms"][t] for t in d_hits) + sum(cfg["polish_terms"][t] for t in p_hits)
 
-    f.update(fails=fails, passes=not fails, club_hits=club, distress_hits=d_hits,
+    pref_blob = " ".join([f["subdivision"] or "", f["community"] or "", f["description"]]).lower()
+    preferred = [n for n in cfg.get("preferred_communities", [])
+                 if re.search(r"(?<![a-z])" + re.escape(n.replace("the ", "", 1) if n.startswith("the ") else n) + r"(?![a-z])", pref_blob)]
+
+    f.update(preferred=preferred, fails=fails, passes=not fails, club_hits=club, distress_hits=d_hits,
              polish_hits=p_hits, text_score=text_score)
     return f
