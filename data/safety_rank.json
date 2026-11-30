@@ -1,0 +1,249 @@
+[
+ {
+  "name": "7299 V\u00eda Genova",
+  "ev_lo": 302,
+  "ev_hi": 336,
+  "stress_lowest": 0.04583362789029554,
+  "roi_minus10": -0.05771585573423185,
+  "comm": "VILLA BORGHESE",
+  "sell": 318.0,
+  "n_pool": 15,
+  "n_at": 4,
+  "n_ev": 4,
+  "ev_med": 320.0,
+  "cushion_ev": 0.0062893081761006275,
+  "resale_cushion": 0.07234705255319629,
+  "rehab_overrun": 0.3146985717218469,
+  "disc": 0.13518316517979234,
+  "conf": "High",
+  "photo": 5.5,
+  "max_ppsf": 336,
+  "p90": 322,
+  "ev_list": [
+   [
+    "7188 Via Verona",
+    336
+   ],
+   [
+    "6518 Via Trento",
+    302
+   ]
+  ]
+ },
+ {
+  "name": "14537 Shadow Wood Lane",
+  "ev_lo": 293,
+  "ev_hi": 430,
+  "stress_lowest": -0.1790053564122211,
+  "roi_minus10": -0.064000770313887,
+  "comm": "COCO WOOD LAKES",
+  "sell": 346.0,
+  "n_pool": 19,
+  "n_at": 3,
+  "n_ev": 2,
+  "ev_med": 361.5,
+  "cushion_ev": 0.044797687861271696,
+  "resale_cushion": 0.07023637646067005,
+  "rehab_overrun": 0.33241836272103203,
+  "disc": 0.14711734831240364,
+  "conf": "High",
+  "photo": 8.5,
+  "max_ppsf": 430,
+  "p90": 419,
+  "ev_list": [
+   [
+    "14888 Sunnyview Lane",
+    293
+   ],
+   [
+    "6251 Hitchin Post Way",
+    430
+   ]
+  ]
+ },
+ {
+  "name": "7767 CORAL LAKE Drive",
+  "ev_lo": 270,
+  "ev_hi": 305,
+  "stress_lowest": 0.02849700434347494,
+  "roi_minus10": -0.05011331489622735,
+  "comm": "EMERALD POINTE",
+  "sell": 287.5,
+  "n_pool": 27,
+  "n_at": 3,
+  "n_ev": 3,
+  "ev_med": 302,
+  "cushion_ev": 0.050434782608695716,
+  "resale_cushion": 0.0750774151360023,
+  "rehab_overrun": 0.2952527627778265,
+  "disc": 0.1419657231876752,
+  "conf": "High",
+  "photo": null,
+  "max_ppsf": 305,
+  "p90": 292,
+  "ev_list": [
+   [
+    "14298 Ruby Pointe Dr",
+    305
+   ],
+   [
+    "7569 Diamond Pointe Cir",
+    302
+   ],
+   [
+    "7889 Lake Sands Dr",
+    270
+   ]
+  ]
+ },
+ {
+  "name": "7123 Via Genova",
+  "ev_lo": 302,
+  "ev_hi": 336,
+  "stress_lowest": 0.04579989359577473,
+  "roi_minus10": -0.057783347249844685,
+  "comm": "VILLA BORGHESE",
+  "sell": 318.0,
+  "n_pool": 16,
+  "n_at": 4,
+  "n_ev": 4,
+  "ev_med": 320.0,
+  "cushion_ev": 0.0062893081761006275,
+  "resale_cushion": 0.0723237085146915,
+  "rehab_overrun": 0.31459702873818124,
+  "disc": 0.1772182094221474,
+  "conf": "High",
+  "photo": 7,
+  "max_ppsf": 336,
+  "p90": 322,
+  "ev_list": [
+   [
+    "7188 Via Verona",
+    336
+   ],
+   [
+    "6518 Via Trento",
+    302
+   ]
+  ]
+ },
+ {
+  "name": "5537 Parkwalk Circle E",
+  "ev_lo": null,
+  "ev_hi": null,
+  "stress_lowest": null,
+  "roi_minus10": -0.03979326844666823,
+  "comm": "PARKWALK",
+  "sell": 248.0,
+  "n_pool": 11,
+  "n_at": 3,
+  "n_ev": 0,
+  "ev_med": null,
+  "cushion_ev": null,
+  "resale_cushion": 0.0791337337296425,
+  "rehab_overrun": 0.2684479844254336,
+  "disc": 0.18147791753913378,
+  "conf": "Medium",
+  "photo": 7.5,
+  "max_ppsf": 288,
+  "p90": 249,
+  "ev_list": []
+ },
+ {
+  "name": "6395 Whispering Wind Way",
+  "ev_lo": 293,
+  "ev_hi": 430,
+  "stress_lowest": -0.12237654009352095,
+  "roi_minus10": -0.06242814226175906,
+  "comm": "COCO WOOD LAKES",
+  "sell": 336.0,
+  "n_pool": 23,
+  "n_at": 1,
+  "n_ev": 2,
+  "ev_med": 361.5,
+  "cushion_ev": 0.0758928571428572,
+  "resale_cushion": 0.07075279975976356,
+  "rehab_overrun": 0.3251844102288595,
+  "disc": 0.21560750788507255,
+  "conf": "High",
+  "photo": 4,
+  "max_ppsf": 336,
+  "p90": 296,
+  "ev_list": [
+   [
+    "14888 Sunnyview Lane",
+    293
+   ],
+   [
+    "6251 Hitchin Post Way",
+    430
+   ]
+  ]
+ },
+ {
+  "name": "8521 LEEWAY Lane",
+  "ev_lo": null,
+  "ev_hi": null,
+  "stress_lowest": null,
+  "roi_minus10": -0.05264243590246265,
+  "comm": "WINDWARD PALM BEACH",
+  "sell": 291.3752913752914,
+  "n_pool": 4,
+  "n_at": 0,
+  "n_ev": 0,
+  "ev_med": null,
+  "cushion_ev": null,
+  "resale_cushion": 0.07414637067112406,
+  "rehab_overrun": 0.295521735221785,
+  "disc": 0.12616228015694608,
+  "conf": "Low",
+  "photo": 6,
+  "max_ppsf": 230,
+  "p90": 230,
+  "ev_list": []
+ },
+ {
+  "name": "6605 JOG PALM Drive",
+  "ev_lo": null,
+  "ev_hi": null,
+  "stress_lowest": null,
+  "roi_minus10": -0.05644178797352154,
+  "comm": "JOG EST",
+  "sell": 307.43432084963666,
+  "n_pool": 2,
+  "n_at": 0,
+  "n_ev": 0,
+  "ev_med": null,
+  "cushion_ev": null,
+  "resale_cushion": 0.0727905922167672,
+  "rehab_overrun": 0.306107810555839,
+  "disc": 0.2626668391619029,
+  "conf": "Low",
+  "photo": null,
+  "max_ppsf": 234,
+  "p90": 234,
+  "ev_list": []
+ },
+ {
+  "name": "5304 Wycombe Ave",
+  "ev_lo": null,
+  "ev_hi": null,
+  "stress_lowest": null,
+  "roi_minus10": -0.04956620738482075,
+  "comm": "UNKNOWN",
+  "sell": 279.0,
+  "n_pool": 0,
+  "n_at": 0,
+  "n_ev": 0,
+  "ev_med": null,
+  "cushion_ev": null,
+  "resale_cushion": 0.07528192623596441,
+  "rehab_overrun": 0.2873040416568386,
+  "disc": 0.28352624892956746,
+  "conf": "Medium",
+  "photo": null,
+  "max_ppsf": null,
+  "p90": null,
+  "ev_list": []
+ }
+]
