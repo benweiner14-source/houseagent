@@ -161,6 +161,9 @@ def evaluate(rec, cfg):
     if any(t in ex_blob for t in cfg.get("excluded_communities", [])):
         fails.append("excluded-community")
 
+    if (f["address"] or "").strip().lower() in {a.lower() for a in cfg.get("owner_removed_addresses", [])}:
+        fails.append("owner-removed")
+
     d_hits = _hits(f["description"], cfg["distress_terms"])
     p_hits = _hits(f["description"], cfg["polish_terms"])
     text_score = sum(cfg["distress_terms"][t] for t in d_hits) + sum(cfg["polish_terms"][t] for t in p_hits)

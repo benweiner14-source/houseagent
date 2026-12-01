@@ -4510,8 +4510,10 @@
   "hoa": 245,
   "hoa_src": "Zillow",
   "roof": "not mentioned",
-  "passes_all": true,
-  "fails": [],
+  "passes_all": false,
+  "fails": [
+   "owner-removed"
+  ],
   "verify_detached": false,
   "preferred": "",
   "text_score": -5,
@@ -7195,8 +7197,10 @@
   "hoa": 192,
   "hoa_src": "Zillow",
   "roof": "not mentioned",
-  "passes_all": true,
-  "fails": [],
+  "passes_all": false,
+  "fails": [
+   "owner-removed"
+  ],
   "verify_detached": true,
   "preferred": "",
   "text_score": -9,
@@ -8000,8 +8004,10 @@
   "hoa": 205,
   "hoa_src": "Zillow",
   "roof": "replaced/new",
-  "passes_all": true,
-  "fails": [],
+  "passes_all": false,
+  "fails": [
+   "owner-removed"
+  ],
   "verify_detached": false,
   "preferred": "",
   "text_score": 0,
@@ -9194,8 +9200,10 @@
   "hoa": 814,
   "hoa_src": "Zillow",
   "roof": "replaced/new 2021",
-  "passes_all": true,
-  "fails": [],
+  "passes_all": false,
+  "fails": [
+   "owner-removed"
+  ],
   "verify_detached": false,
   "preferred": "valencia isles",
   "text_score": -5,
@@ -10520,8 +10528,10 @@
   "hoa": 198,
   "hoa_src": "Zillow",
   "roof": "replaced/new 2019",
-  "passes_all": true,
-  "fails": [],
+  "passes_all": false,
+  "fails": [
+   "owner-removed"
+  ],
   "verify_detached": false,
   "preferred": "",
   "text_score": -9,

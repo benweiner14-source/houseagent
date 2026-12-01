@@ -190,5 +190,12 @@
     "JONES PAR",
     "INDIAN SPRING",
     "COUNTRY GREENS"
+  ],
+  "owner_removed_addresses": [
+    "6395 Whispering Wind Way",
+    "9099 Carma Drive",
+    "11163 Mandalay Way",
+    "5034 Minto Road",
+    "14677 Shadow Wood Lane"
   ]
 }
